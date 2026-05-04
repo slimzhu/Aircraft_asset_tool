@@ -1,0 +1,17 @@
+aircraft_family,engine_pattern,value_adj_pct,risk_adj_score,maintenance_reserve_multiplier,notes
+narrowbody_a320_family,CFM56,0.0,0,1.0,Mature A320ceo engine baseline
+narrowbody_a320_family,V2500,-0.01,0,1.03,Slight liquidity discount versus baseline
+narrowbody_a320_family,LEAP-1A,0.03,0,1.05,New technology premium with moderate reserve uplift
+narrowbody_a320_family,PW1100G,-0.02,1,1.12,GTF maturity risk reflected in score uplift
+narrowbody_b737_family,CFM56,0.0,0,1.0,Mature NG baseline
+narrowbody_b737_family,LEAP-1B,0.02,0,1.04,MAX engine premium with modest reserve uplift
+widebody_a330_family,CF6,-0.01,0,1.02,Older engine market discount
+widebody_a330_family,TRENT 700,0.0,0,1.03,Mainstream A330 baseline
+widebody_a330_family,TRENT 7000,0.03,0,1.07,A330neo engine premium
+widebody_a350_family,TRENT XWB,0.04,0,1.08,Strong in-production engine support
+widebody_b777_family,GE90,0.02,0,1.08,Primary B777 market engine
+widebody_b777_family,TRENT 800,-0.03,1,1.14,Smaller operator base and higher maintenance caution
+widebody_b787_family,GENX,0.01,0,1.07,B787 baseline with moderate reserve level
+widebody_b787_family,TRENT 1000,-0.04,1,1.15,Known reliability concerns reflected conservatively
+regional_ejet_family,CF34,0.0,0,1.0,Regional jet baseline
+regional_ejet_family,PW1900G,-0.01,1,1.10,E2 geared turbofan maturity caution

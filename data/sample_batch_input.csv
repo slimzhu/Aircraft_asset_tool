@@ -1,0 +1,6 @@
+aircraft_type,age_years,flight_hours,flight_cycles,status,engine_type,llp_remaining_pct,next_shop_visit_years,market_demand_score,monthly_lease_rate_usd,lrf_pct,current_lease_status,operator_credit_score,remaining_lease_years,discount_rate_pct,residual_value_pct_of_reference
+A320-200,10,38000,24000,Active,CFM56-5B,60,2,4,220000,0.0075,On Lease,4,5,9.0,55
+A321neo,4,9000,4200,Active,LEAP-1A,88,5,5,355000,0.0075,On Lease,4,8,8.5,62
+A330-300,13,41000,9800,Active,TRENT 700,52,1.5,3,420000,0.0065,On Lease,3,4,9.5,45
+B777-300ER,12,52000,7800,Active,GE90,48,1.2,4,980000,0.0060,On Lease,4,6,9.0,48
+E195-E2,3,6500,3600,Active,PW1900G,90,6,4,165000,0.0080,On Lease,3,7,9.5,58

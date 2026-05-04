@@ -1,0 +1,13 @@
+aircraft_family,market_segment,demand_outlook,lease_rate_trend_pct,value_trend_pct,commentary
+narrowbody_a320_family,Narrowbody,Strong,0.05,0.04,Deep operator base and resilient lease demand
+narrowbody_b737_family,Narrowbody,Strong,0.04,0.03,Large global installed base supports liquidity
+narrowbody_b757_family,Narrowbody,Mixed,0.01,-0.01,Niche cargo and replacement story but aging fleet
+regional_ejet_family,Regional,Moderate,0.02,0.01,Selective airline demand with regional network relevance
+widebody_a330_family,Widebody,Moderate,0.02,0.01,Balanced market with cargo and mid-haul support
+widebody_a350_family,Widebody,Strong,0.04,0.05,Modern long-haul platform with favorable operator interest
+widebody_b767_family,Widebody,Mixed,0.01,0.00,Cargo demand supports older airframes
+widebody_b777_family,Widebody,Strong,0.03,0.03,Freighter and long-haul demand remain supportive
+widebody_b787_family,Widebody,Strong,0.04,0.04,Modern fuel-efficient platform with active secondary interest
+very_large_b747_family,Very Large,Weak,-0.03,-0.05,Passenger market liquidity is structurally weak
+very_large_a380_family,Very Large,Mixed,-0.01,-0.02,Selective revival but still limited buyer universe
+other,Other,Moderate,0.00,0.00,Fallback trend assumption
